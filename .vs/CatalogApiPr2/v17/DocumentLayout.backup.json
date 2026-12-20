@@ -3,8 +3,68 @@
   "WorkspaceRootPath": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Migrations\\20261220214913_InitApiDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CatalogApiPr2\\Migrations\\20261220214913_InitApiDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\products\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\products\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapi.client\\models\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3FF14C1E-F0B3-4801-BCEE-1A05806263C4}|CatalogApi.Client\\CatalogApi.Client.csproj|solutionrelative:catalogapi.client\\models\\categorymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapipr2\\migrations\\20261220214913_initapidb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|solutionrelative:catalogapipr2\\migrations\\20261220214913_initapidb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{788A53EF-A60B-4541-8851-EEA302658AE4}|CatalogApiPr2\\CatalogApiPr2.csproj|c:\\users\\alexk\\source\\repos\\catalogapipr2\\catalogapipr2\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -55,6 +115,201 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:30:24.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Products\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Products\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Products\\Delete.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Products\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:29:59.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Products\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Products\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Products\\Edit.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Products\\Edit.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowCkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:29:36.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowCoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:29:12.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:28:25.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:27:53.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Categories\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:27:24.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Categories\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:27:07.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "CatalogApi.Client\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-20T22:26:27.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "CatalogApi.Client\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswHEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T22:24:10.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "CatalogApi.Client\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAswFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T22:23:49.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CatalogApi.Client\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-20T22:22:55.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Program.cs",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Program.cs",
+              "RelativeToolTip": "CatalogApi.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T22:22:30.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Models\\ProductModel.cs",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Models\\ProductModel.cs",
+              "RelativeToolTip": "CatalogApi.Client\\Models\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T22:22:16.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryModel.cs",
+              "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Models\\CategoryModel.cs",
+              "RelativeDocumentMoniker": "CatalogApi.Client\\Models\\CategoryModel.cs",
+              "ToolTip": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApi.Client\\Models\\CategoryModel.cs",
+              "RelativeToolTip": "CatalogApi.Client\\Models\\CategoryModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T22:21:45.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "20261220214913_InitApiDb.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Migrations\\20261220214913_InitApiDb.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Migrations\\20261220214913_InitApiDb.cs",
@@ -67,7 +322,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 16,
               "Title": "ProductsController.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Controllers\\ProductsController.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Controllers\\ProductsController.cs",
@@ -75,12 +330,11 @@
               "RelativeToolTip": "CatalogApiPr2\\Controllers\\ProductsController.cs",
               "ViewState": "AgIAAEIAAAAAAAAAAAAswGYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T21:41:28.639Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:41:28.639Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 17,
               "Title": "CategoriesController.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Controllers\\CategoriesController.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Controllers\\CategoriesController.cs",
@@ -88,12 +342,11 @@
               "RelativeToolTip": "CatalogApiPr2\\Controllers\\CategoriesController.cs",
               "ViewState": "AgIAADcAAAAAAAAAAAAcwFQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T21:39:43.822Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:39:43.822Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 18,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Program.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Program.cs",
@@ -101,12 +354,11 @@
               "RelativeToolTip": "CatalogApiPr2\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T21:37:49.084Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:37:49.084Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 19,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Properties\\launchSettings.json",
@@ -114,12 +366,11 @@
               "RelativeToolTip": "CatalogApiPr2\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-20T21:37:08.832Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:37:08.832Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 20,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\appsettings.json",
               "RelativeDocumentMoniker": "CatalogApiPr2\\appsettings.json",
@@ -127,12 +378,11 @@
               "RelativeToolTip": "CatalogApiPr2\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-20T21:36:44.358Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:36:44.358Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 21,
               "Title": "DbSeeder.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Data\\DbSeeder.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Data\\DbSeeder.cs",
@@ -140,12 +390,11 @@
               "RelativeToolTip": "CatalogApiPr2\\Data\\DbSeeder.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T21:36:26.428Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:36:26.428Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 22,
               "Title": "CatalogApiDbContext.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
@@ -153,12 +402,11 @@
               "RelativeToolTip": "CatalogApiPr2\\Data\\CatalogApiDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T21:35:59.441Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:35:59.441Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 23,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Models\\Product.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Models\\Product.cs",
@@ -166,12 +414,11 @@
               "RelativeToolTip": "CatalogApiPr2\\Models\\Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T21:35:35.644Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:35:35.644Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 24,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\AlexK\\source\\repos\\CatalogApiPr2\\CatalogApiPr2\\Models\\Category.cs",
               "RelativeDocumentMoniker": "CatalogApiPr2\\Models\\Category.cs",
@@ -179,8 +426,7 @@
               "RelativeToolTip": "CatalogApiPr2\\Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-20T21:35:10.09Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-20T21:35:10.09Z"
             }
           ]
         }

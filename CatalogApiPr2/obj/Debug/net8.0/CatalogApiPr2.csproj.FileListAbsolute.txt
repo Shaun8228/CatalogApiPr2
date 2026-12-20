@@ -136,3 +136,4 @@ C:\Users\AlexK\source\repos\CatalogApiPr2\CatalogApiPr2\obj\Debug\net8.0\refint\
 C:\Users\AlexK\source\repos\CatalogApiPr2\CatalogApiPr2\obj\Debug\net8.0\CatalogApiPr2.pdb
 C:\Users\AlexK\source\repos\CatalogApiPr2\CatalogApiPr2\obj\Debug\net8.0\CatalogApiPr2.genruntimeconfig.cache
 C:\Users\AlexK\source\repos\CatalogApiPr2\CatalogApiPr2\obj\Debug\net8.0\ref\CatalogApiPr2.dll
+C:\Users\AlexK\source\repos\CatalogApiPr2\CatalogApiPr2\obj\Debug\net8.0\CatalogApiPr2.sourcelink.json
